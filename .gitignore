@@ -1,0 +1,18 @@
+```
+# macOS
+.DS_Store
+*.app/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
